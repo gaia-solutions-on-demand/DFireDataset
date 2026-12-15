@@ -4,7 +4,7 @@
 
 ### :bulb: About
 
-D-Fire is an image dataset of fire and smoke occurrences designed for machine learning and object detection algorithms. It contains more than 21,000 images, compiled from our own surveillance cameras, the web, and public datasets. A summary of its composition is shown below.
+D-Fire is an image dataset of fire and smoke occurrences designed for machine learning and object detection algorithms. It contains more than 21,000 images, compiled from our own surveillance cameras (6,722 images with prefix AoF), the web (9,442 images with prefix WEB), and public datasets (1,054 images with prefix PublicDataset). A summary of its composition is shown below.
 
 <div align="center">
 <table>
